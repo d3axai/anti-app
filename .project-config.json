@@ -1,0 +1,47 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [
+    "db",
+    "server",
+    "user"
+  ],
+  "dev_command": "pnpm run dev",
+  "env_vars": {
+    "DATABASE_URL": "mysql://RV2SiWyMYmdTX6f.65404a5f9c09:7VXGxn9nq7J4mH75KXfM@gateway06.us-east-1.prod.aws.tidbcloud.com:4000/5gkAPBvbRnmQZgPQKdnLKQ?ssl={\"rejectUnauthorized\":true}"
+  },
+  "experiments": [
+    "no_db_push"
+  ],
+  "git_remote": {
+    "repo_url": "s3://vida-prod-gitrepo/webdev-git/310519663631712845/5gkAPBvbRnmQZgPQKdnLKQ",
+    "access_key_id": "ASIAZV3A2ECZED6NNZYC",
+    "secret_access_key": "XuTJbMQV4xiRiU4fsjThjjpVZaV/pPt3g640u7DC",
+    "session_token": "IQoJb3JpZ2luX2VjEAsaCXVzLWVhc3QtMSJGMEQCIHIdY63mwllEx5F+qOfQJEz0ogdTEQlARuwAoofVAkDiAiAcHvzVTDwoZFjv4aBulBpWRIyWHKl88Pe8A/U+3ac7tSr/AwjT//////////8BEAQaDDY2NTM4NjA5ODg2NiIM65m7WCKqGrasl+grKtMDcQ+zI2JKXZLjtAon5PPVYpcBAWnmqPzjloUQzA1X95BxGjsK7D/MFl7bnt2oiGu46OdRgjG+y3OIlHAMfdC4mccPLQDg/4IclM8uOlRlqllkv90YVTQIkZ/iYKoucvMlLy6kuVwkDzI2Pzz8Nvssfl3iKtXKMiPZ4mnnXo/gtYxdJHqNVxDfyKCuCcJazebIaxZ+D4Xa5Ix2gFklkR217JuXjx1KEUEnpmR2OF+Oipn1y7FhBjnOH0sw1I612S01HHNu6tsGiVXpH0ycpT1h1p/jXNoh+YkePL3YoPH+SdkF9Sf7SKpSko5DPKuwWVw4VSpgP4ylRJgUR6ejCOL8ejL3wi5gEQPuiJNM9Y6XXgrvVxGyFl8xW5qBzme//wNGAjo9TeddPTuHzo2NOhpA9QNrREv7EUsrZcfKRnEayslqVnH4zis3cmBYXyddSY/RgInYZ2d+KOCkEAGn9FRSB36ClU6SE6mz8WWEfH3eN/kCWoh5GYQdIztVXgS1Mh/uusUcYCuMqEX7XeEYhSz3RfGWVPCYX5+OffOpt44faVwuauXpACO72SWL5TXa2Dl5OOgeYIyL5fGrlqTNJUkIvNjcox6UraCFSW4JxXin+nHbkWkw1e+w0AY6ngGK3VGfCubWGKs1XbQOVepvpP+31n7OTQrvuC4oSjAql3ai1QC6FreRc1BTQLIcTY8a+jno8Z9eQwbqissprGj++RIt5jSArxK6KCBBZh3co+OMPYE7fmz4SxNxCiu7qyKvS9p2oS2b0/ZB3e2IktUC6MX9+Yx172nu4uGcWYSWAzdY5OMXE3mA1567Otcq4zErYDu8cDkWs31udnA3ag==",
+    "expiration": "2026-05-19T22:13:41.000Z"
+  },
+  "name": "anti-recoil-app",
+  "path": "/home/ubuntu/anti-recoil-app",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "Lb5J5sSUaGiNJqMPYJku9y",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "EXPO_APP_QR_URL": "exps://8081-icn3t6dddwbc1kvzf7fkt-c0556009.sg1.manus.computer",
+    "EXPO_PACKAGER_PROXY_URL": "https://8081-icn3t6dddwbc1kvzf7fkt-c0556009.sg1.manus.computer",
+    "EXPO_PUBLIC_API_BASE_URL": "https://3000-icn3t6dddwbc1kvzf7fkt-c0556009.sg1.manus.computer",
+    "JWT_SECRET": "BTtBvRjF6oRzANdVQGkuen",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "عماني",
+    "OWNER_OPEN_ID": "8kQAyuvYLcCLLAR7EavkGB",
+    "REACT_NATIVE_PACKAGER_HOSTNAME": "8081-icn3t6dddwbc1kvzf7fkt-c0556009.sg1.manus.computer",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "7f65bde9-fd64-419b-99c8-02b7430a52e8",
+    "VITE_APP_ID": "5gkAPBvbRnmQZgPQKdnLKQ",
+    "VITE_APP_LOGO": "https://d2xsxph8kpxj0f.cloudfront.net/310519663222961152/9QuAyidfU4qmdFJeHYdoV2/icon-ATYfzZ63UWGYxH7ZeWVhFD.png",
+    "VITE_APP_TITLE": "Anti-Recoil Gaming Assistant",
+    "VITE_FRONTEND_FORGE_API_KEY": "CY3rAAkG9YakUbEaSMgGM8",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "app",
+  "test_command": "pnpm test"
+}
